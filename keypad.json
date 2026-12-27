@@ -1,0 +1,240 @@
+{
+  "schema": "macro-keypad-v1",
+  "name": "Macro Keypad",
+  "profile": "keypad-unique.json",
+  "layers": {
+    "1": {
+      "U1": {
+        "type": "run",
+        "argv": [
+          "notepad.exe"
+        ]
+      },
+      "U2": {
+        "type": "run",
+        "argv": [
+          "calc.exe"
+        ]
+      },
+      "U3": {
+        "type": "run",
+        "argv": [
+          "explorer.exe"
+        ]
+      },
+      "U4": {
+        "type": "run",
+        "argv": [
+          "mspaint.exe"
+        ]
+      },
+      "M1": {
+        "type": "keys",
+        "keys": "CTRL+C"
+      },
+      "M2": {
+        "type": "keys",
+        "keys": "CTRL+V"
+      },
+      "M3": {
+        "type": "keys",
+        "keys": "CTRL+X"
+      },
+      "M4": {
+        "type": "keys",
+        "keys": "CTRL+Z"
+      },
+      "L1": {
+        "type": "window",
+        "direction": "previous"
+      },
+      "L2": {
+        "type": "window",
+        "direction": "next"
+      },
+      "L3": {
+        "type": "window",
+        "direction": "task-view"
+      },
+      "L4": {
+        "type": "keys",
+        "keys": "WIN+D"
+      },
+      "upper.cw": {
+        "type": "volume",
+        "steps": 1
+      },
+      "upper.ccw": {
+        "type": "volume",
+        "steps": -1
+      },
+      "upper.press": {
+        "type": "volume",
+        "mute": true
+      },
+      "lower.cw": {
+        "type": "scroll",
+        "axis": "vertical",
+        "steps": -1
+      },
+      "lower.ccw": {
+        "type": "scroll",
+        "axis": "vertical",
+        "steps": 1
+      },
+      "lower.press": {
+        "type": "keys",
+        "keys": "HOME"
+      }
+    },
+    "2": {
+      "U1": {
+        "type": "keys",
+        "keys": "CTRL+A"
+      },
+      "U2": {
+        "type": "keys",
+        "keys": "CTRL+F"
+      },
+      "U3": {
+        "type": "keys",
+        "keys": "CTRL+S"
+      },
+      "U4": {
+        "type": "keys",
+        "keys": "CTRL+Y"
+      },
+      "M1": {
+        "type": "keys",
+        "keys": "LEFT"
+      },
+      "M2": {
+        "type": "keys",
+        "keys": "RIGHT"
+      },
+      "M3": {
+        "type": "keys",
+        "keys": "UP"
+      },
+      "M4": {
+        "type": "keys",
+        "keys": "DOWN"
+      },
+      "L1": {
+        "type": "keys",
+        "keys": "HOME"
+      },
+      "L2": {
+        "type": "keys",
+        "keys": "END"
+      },
+      "L3": {
+        "type": "keys",
+        "keys": "PAGEUP"
+      },
+      "L4": {
+        "type": "keys",
+        "keys": "PAGEDOWN"
+      },
+      "upper.cw": {
+        "type": "brightness",
+        "delta": 5
+      },
+      "upper.ccw": {
+        "type": "brightness",
+        "delta": -5
+      },
+      "upper.press": {
+        "type": "brightness",
+        "set": 50
+      },
+      "lower.cw": {
+        "type": "scroll",
+        "axis": "horizontal",
+        "steps": 1
+      },
+      "lower.ccw": {
+        "type": "scroll",
+        "axis": "horizontal",
+        "steps": -1
+      },
+      "lower.press": {
+        "type": "keys",
+        "keys": "ESC"
+      }
+    },
+    "3": {
+      "U1": {
+        "type": "keys",
+        "keys": "CTRL+T"
+      },
+      "U2": {
+        "type": "keys",
+        "keys": "CTRL+SHIFT+T"
+      },
+      "U3": {
+        "type": "keys",
+        "keys": "CTRL+TAB"
+      },
+      "U4": {
+        "type": "keys",
+        "keys": "CTRL+SHIFT+TAB"
+      },
+      "M1": {
+        "type": "keys",
+        "keys": "CTRL+PLUS"
+      },
+      "M2": {
+        "type": "keys",
+        "keys": "CTRL+MINUS"
+      },
+      "M3": {
+        "type": "keys",
+        "keys": "CTRL+0"
+      },
+      "M4": {
+        "type": "keys",
+        "keys": "F5"
+      },
+      "L1": {
+        "type": "keys",
+        "keys": "MEDIA_PREVIOUS"
+      },
+      "L2": {
+        "type": "keys",
+        "keys": "PLAY_PAUSE"
+      },
+      "L3": {
+        "type": "keys",
+        "keys": "MEDIA_NEXT"
+      },
+      "L4": {
+        "type": "noop"
+      },
+      "upper.cw": {
+        "type": "volume",
+        "steps": 2
+      },
+      "upper.ccw": {
+        "type": "volume",
+        "steps": -2
+      },
+      "upper.press": {
+        "type": "volume",
+        "mute": true
+      },
+      "lower.cw": {
+        "type": "keys",
+        "keys": "ALT+ESC"
+      },
+      "lower.ccw": {
+        "type": "keys",
+        "keys": "ALT+SHIFT+ESC"
+      },
+      "lower.press": {
+        "type": "window",
+        "direction": "task-view"
+      }
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "schema": "usbwatch-profile-v1",
+  "id": "macro-keypad-unique",
+  "description": "Verified stored signatures for the 1189:8840 macro keypad.",
+  "streams": [
+    {
+      "id": "keyboard",
+      "endpoint": 130,
+      "direction": "IN",
+      "transfer": "INTERRUPT",
+      "event": "COMPLETE",
+      "length": 9,
+      "prefix": "01",
+      "fields": [
+        {
+          "id": "keycode",
+          "kind": "set",
+          "offset": 3,
+          "width": 1,
+          "count": 6,
+          "ignore": [
+            0
+          ],
+          "map": {
+            "4": {
+              "control": "U1",
+              "layer": 1
+            },
+            "5": {
+              "control": "U2",
+              "layer": 1
+            },
+            "6": {
+              "control": "U3",
+              "layer": 1
+            },
+            "7": {
+              "control": "U4",
+              "layer": 1
+            },
+            "8": {
+              "control": "M1",
+              "layer": 1
+            },
+            "9": {
+              "control": "M2",
+              "layer": 1
+            },
+            "10": {
+              "control": "M3",
+              "layer": 1
+            },
+            "11": {
+              "control": "M4",
+              "layer": 1
+            },
+            "12": {
+              "control": "L1",
+              "layer": 1
+            },
+            "13": {
+              "control": "L2",
+              "layer": 1
+            },
+            "14": {
+              "control": "L3",
+              "layer": 1
+            },
+            "15": {
+              "control": "L4",
+              "layer": 1
+            },
+            "32": {
+              "control": "upper.cw",
+              "layer": 1
+            },
+            "31": {
+              "control": "upper.press",
+              "layer": 1
+            },
+            "30": {
+              "control": "upper.ccw",
+              "layer": 1
+            },
+            "35": {
+              "control": "lower.cw",
+              "layer": 1
+            },
+            "34": {
+              "control": "lower.press",
+              "layer": 1
+            },
+            "33": {
+              "control": "lower.ccw",
+              "layer": 1
+            },
+            "27": {
+              "control": "U1",
+              "layer": 2
+            },
+            "16": {
+              "control": "U2",
+              "layer": 2
+            },
+            "17": {
+              "control": "U3",
+              "layer": 2
+            },
+            "18": {
+              "control": "U4",
+              "layer": 2
+            },
+            "19": {
+              "control": "M1",
+              "layer": 2
+            },
+            "20": {
+              "control": "M2",
+              "layer": 2
+            },
+            "21": {
+              "control": "M3",
+              "layer": 2
+            },
+            "22": {
+              "control": "M4",
+              "layer": 2
+            },
+            "23": {
+              "control": "L1",
+              "layer": 2
+            },
+            "24": {
+              "control": "L2",
+              "layer": 2
+            },
+            "25": {
+              "control": "L3",
+              "layer": 2
+            },
+            "26": {
+              "control": "L4",
+              "layer": 2
+            },
+            "29": {
+              "control": "upper.cw",
+              "layer": 2
+            },
+            "36": {
+              "control": "upper.press",
+              "layer": 2
+            },
+            "37": {
+              "control": "upper.ccw",
+              "layer": 2
+            },
+            "38": {
+              "control": "lower.cw",
+              "layer": 2
+            },
+            "39": {
+              "control": "lower.press",
+              "layer": 2
+            },
+            "104": {
+              "control": "lower.ccw",
+              "layer": 2
+            },
+            "28": {
+              "control": "U1",
+              "layer": 3
+            },
+            "105": {
+              "control": "U2",
+              "layer": 3
+            },
+            "106": {
+              "control": "U3",
+              "layer": 3
+            },
+            "107": {
+              "control": "U4",
+              "layer": 3
+            },
+            "108": {
+              "control": "M1",
+              "layer": 3
+            },
+            "109": {
+              "control": "M2",
+              "layer": 3
+            },
+            "110": {
+              "control": "M3",
+              "layer": 3
+            },
+            "111": {
+              "control": "M4",
+              "layer": 3
+            },
+            "112": {
+              "control": "L1",
+              "layer": 3
+            },
+            "113": {
+              "control": "L2",
+              "layer": 3
+            },
+            "114": {
+              "control": "L3",
+              "layer": 3
+            },
+            "115": {
+              "control": "L4",
+              "layer": 3
+            },
+            "58": {
+              "control": "upper.cw",
+              "layer": 3
+            },
+            "59": {
+              "control": "upper.press",
+              "layer": 3
+            },
+            "60": {
+              "control": "upper.ccw",
+              "layer": 3
+            },
+            "61": {
+              "control": "lower.cw",
+              "layer": 3
+            },
+            "62": {
+              "control": "lower.press",
+              "layer": 3
+            },
+            "63": {
+              "control": "lower.ccw",
+              "layer": 3
+            }
+          },
+          "invalid": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "programming": {
+    "adapter": "ch57x-standard-12x2",
+    "controls": {
+      "U1": 1,
+      "U2": 2,
+      "U3": 3,
+      "U4": 4,
+      "M1": 5,
+      "M2": 6,
+      "M3": 7,
+      "M4": 8,
+      "L1": 9,
+      "L2": 10,
+      "L3": 11,
+      "L4": 12,
+      "upper.cw": 16,
+      "upper.press": 17,
+      "upper.ccw": 18,
+      "lower.cw": 19,
+      "lower.press": 20,
+      "lower.ccw": 21
+    }
+  }
+}
