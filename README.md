@@ -6,6 +6,11 @@ for generic capture, configuration and report decoding. No pip packages are
 required. Python 3.10+ and Windows are required for live input and execution.
 The Python-only DSL validator and tests can run elsewhere.
 
+Tested on "Mini Macro Programmable Keyboard, One Handed Gaming Programmable
+Custom Keyboards Multifunction 12 Keys 2 Knobs Compatible for Mac OS, Windows,
+Vista, Macro Keyboard Suitable for Office Gaming Lab" available from
+Amazon.co.uk: https://link.amazon/B0heCrkYb
+
 ## Upgrade from 0.1.2
 
 Copy macro_keypad.py and keypad_actions.py into your existing installation.
